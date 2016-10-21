@@ -16,10 +16,20 @@
 
 ## MySQL
 
-## LDAP
+## LDAP Configuration
 
-`docker run --name open-ldap osixia/openldap:1.1.6`
+### MySQL LDAP
 
+### LDAP container
+
+`docker run --volume /data/slapd/database:/var/lib/ldap --volume /data/slapd/config:/etc/ldap/slapd.d --name open-ldap --detach osixia/openldap:1.1.6`
+
+### phpLDAPadmin container
+
+Run a phpLDAPadmin docker image with your ldap docker ldap
+`doker run --env PHPLDAPADMIN_LDAP_HOSTS=ip-du-conteneur --env PHPLDAPADMIN_HTTPS=false --detach osixia/phpldapadmin:0.6.11`77
+
+You can access phpLDAPadmin on [phpLDAPadmin](http://localhost:6443)
 
 ## RabbitMQ
 
