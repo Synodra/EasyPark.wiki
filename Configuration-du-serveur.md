@@ -20,6 +20,14 @@
 
 ### MySQL LDAP
 
+création d'un user et la base de donnée associé
+CREATE USER 'openldap'@'localhost' IDENTIFIED BY 'yourpassword';
+CREATE DATABASE ID NOT EXISTS openldap;
+GRANT ALL PRIVILEGES ON openldap.* TO 'openldap'@'localhost';
+FLUSH PRIVILEGES;
+exit
+
+/
 ### LDAP container
 
 `docker run --volume /data/slapd/database:/var/lib/ldap --volume /data/slapd/config:/etc/ldap/slapd.d --name open-ldap --detach osixia/openldap:1.1.6`
