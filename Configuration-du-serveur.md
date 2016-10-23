@@ -41,4 +41,11 @@ You can access phpLDAPadmin on [phpLDAPadmin](http://localhost:6443)
 
 ## RabbitMQ
 
+### Création du conteneur 
+Démarrage du conteneur RabbitMQ
 `docker run -d --hostname my-rabbit --name some-rabbit rabbitmq:3-management`
+
+### Activation du plugin MQTT
+Connection à la console du conteneur
+`docker exec -t -i [nom conteneur] /bin/bash` 
+`rabbitmq-plugins enable rabbitmq_mqtt`
