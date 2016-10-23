@@ -41,3 +41,4 @@ You can access phpLDAPadmin on [phpLDAPadmin](http://localhost:6443)
 
 ## RabbitMQ
 
+`docker run -d --hostname my-rabbit --name some-rabbit rabbitmq:3-management`
