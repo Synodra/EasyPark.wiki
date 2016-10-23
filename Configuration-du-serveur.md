@@ -49,3 +49,9 @@ Démarrage du conteneur RabbitMQ
 Connection à la console du conteneur
 `docker exec -t -i [nom conteneur] /bin/bash` 
 `rabbitmq-plugins enable rabbitmq_mqtt`
+
+## Node-RED
+
+### Création du conteneur
+
+`docker run -it -p 1880:1880 --name mynodered --link some-rabbit:rabbit nodered/node-red-docker`
